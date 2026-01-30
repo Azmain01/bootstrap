@@ -1,89 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PetShop</title>
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-
-    <style>
-        body {
-            background-color: #fff;
-        }
-
-        .section-title {
-            margin-bottom: 20px;
-        }
-
-        .card img {
-            height: 200px;
-            object-fit: cover;
-            border-top-left-radius: 6px;
-            border-top-right-radius: 6px;
-        }
-
-        footer {
-            background-color: #212529;
-            color: #fff;
-        }
-    </style>
+    <title>Cox's Bazar</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 </head>
-
 <body>
 
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="#">PetShop.com</a>
-
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarExample"
+                aria-controls="navbarExample" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-
-            <div class="collapse navbar-collapse" id="navMenu">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">Popular</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            <a class="navbar-brand" href="#"><img src="learning.png" width="36" /></a>
+            <div class="collapse navbar-collapse" id="navbarExample">
+                <ul class="navbar-nav me-auto mb-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#">Team</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Projects</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Cox's Bazar</a></li>
+                            <li><a class="dropdown-item" href="#">Bandarban</a></li>
+                            <li>
+                                <hr class="dropdown-divider" />
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
                 </ul>
+                <div class="d-flex align-items-center flex-column flex-lg-row">
+                    <form class="me-2 mb-2 mb-lg-0">
+                        <input type="text" class="form-control form-control-sm" placeholder="Search" />
+                    </form>
+                    <a class="btn btn-primary" href="">Sign up</a>
+                </div>
             </div>
         </div>
     </nav>
+    <h1>Cox's Bazar</h1>
+    <p><b>Cox’s Bazar</b> is a coastal town in <b>southeastern Bangladesh</b>, best known for its long, sandy shoreline along the Bay of
+    Bengal. The beach stretches for about <b>120 kilometers</b>, making it one of the longest natural sea beaches . <br><br>    
+    It’s wide, flat, and open, with gentle waves that change mood from calm mornings to dramatic evenings. <br><br>
+    
+    The town itself is lively and a bit chaotic in the way many <b>South Asian</b> tourist spots are. You’ll find fish markets,
+    small shops, street food stalls, and hotels packed close together. Fresh seafood is everywhere, especially dried fish,
+    which is a local specialty and a big part of the area’s <b>economy</b>. <br><br>
+    a
+    Beyond the main beach, Cox’s Bazar has quieter and more <b>scenic spots</b>. <b>Inani Bech</b> is known for its coral stones and
+    clear water, while <b>Himchari</b> offers green hills, waterfalls, and views of the sea from above. A short trip south takes
+    you to <b>Teknaf</b>, where the <b>Naf River</b> meets the sea and the land narrows toward the border with <b>Myanmar</b>. <br><br>
+    
+    Cox’s Bazar is also close to important  <b>cultural and environmental</b> areas. <b>Buddhist temples</b>  reflect the heritage of local
+    communities, and nearby forests and wetlands support diverse wildlife. At the same time, the region has drawn global
+    attention for hosting large numbers of <b>Rohingya</b> refugees, adding a serious and human dimension to a place often seen
+    only as a <b>tourist</b> . <br><br>
+    
+    Overall, Cox’s Bazar is a mix of natural beauty, busy local life, and complex realities. It’s a place where stunning
+    sunsets sit alongside everyday struggles, and that contrast is part of what makes it memorable.
+</p>
 
-    <section class="container py-5">
-        <h2 class="text-center section-title">Our Products</h2>
+<h1>Bandarban</h1>
+<p>Bandarban is one of those places that quietly stays with you.
 
-        <div class="row g-4 justify-content-center">
+Tucked away in southeastern Bangladesh, it sits in the Chittagong Hill Tracts, where the land finally gets tired of
+being flat and starts to rise. Hills roll into one another, covered in deep green forests, cut through by narrow rivers
+and winding roads. The air feels different here. Cooler, calmer, and slower.
 
-            <div class="col-md-3">
-                <div class="card">
-                    <img src="dogfood.jpg" alt="Dog Food">
-                    <div class="card-body text-center">
-                        <h5 class="card-title">Dog Food</h5>
-                        <p class="card-text">Premium nutrition for dogs</p>
-                        <button class="btn btn-primary btn-sm">Buy Now</button>
-                    </div>
-                </div>
-            </div>
+What makes Bandarban special is not just the scenery, though that alone is reason enough to go. It is the feeling of
+space. You see long stretches of hills without buildings, clouds drifting low enough to touch, and stars at night that
+actually look like stars. Popular spots like Nilgiri, Nilachal, and Boga Lake offer views that feel unreal, especially
+early in the morning when mist wraps around the hills.
 
-            <div class="col-md-3">
-                <div class="card">
-                    <img src="catfood.jpg" alt="Cat Food">
-                    <div class="card-body text-center">
-                        <h5 class="card-title">Cat Food</h5>
-                        <p class="card-text">Premium nutrition for cats</p>
-                        <button class="btn btn-primary btn-sm">Buy Now</button>
-                    </div>
-                </div>
-            </div>
+Bandarban is also home to many indigenous communities, including the Marma, Chakma, and Mro. Their villages are
+scattered across the hills, and their cultures, languages, and traditions add a depth you do not find in typical tourist
+towns. Life here moves at its own pace, shaped by nature more than by clocks.
 
-        </div>
-    </section>
+Travel in Bandarban is simple but not always easy. Roads can be rough, weather can change quickly, and phone signals
+come and go. But that is part of the charm. It asks you to slow down, pay attention, and be present.
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+Bandarban is not loud or flashy. It does not try to impress you. It just exists, quietly beautiful, and if you let it,
+it teaches you how peaceful the world can feel when you step away from everything familiar.
+</p>
 
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
 </body>
-
 </html>
